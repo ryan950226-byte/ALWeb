@@ -1,0 +1,15 @@
+git config --global user.email "ryan950226@gmail.com"
+git config --global user.name "RYAN950226"
+git init
+git add .
+git commit -m "上傳 AIWeb"
+git branch -M main
+git remote add origin https://github.com/ryan950226-byte/ALWeb
+git push -u origin main
+
+
+git config --global user.email "ryan950226@gmail.com"
+git config --global user.name "RYAN950226"
+git add .
+git commit -m "在其他電腦更新 AIWeb"
+git push origin main
